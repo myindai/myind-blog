@@ -3,7 +3,7 @@ title: "How to Keep Passport and ID Copies on Your Phone Safely"
 meta_title: "How to Keep Passport and ID Copies on Your Phone"
 description: "Store a passport copy on your phone without leaving it in your photo roll. One locked place, clean-up of stray copies and a plan for a lost phone."
 keyword: "store passport copy on phone"
-date: "2027-01-16"
+date: "2027-01-14"
 checked: true
 ---
 

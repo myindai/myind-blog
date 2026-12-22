@@ -3,7 +3,7 @@ title: "iPhone Files App Not Showing Files: Causes and Fixes"
 meta_title: "iPhone Files App Not Showing Files: Causes and Fixes"
 description: "Files missing from the iPhone Files app? Match what you see to the cause: iCloud Drive off, a hidden location, the wrong account or a deletion."
 keyword: "iphone files app not showing files"
-date: "2027-01-01"
+date: "2026-12-31"
 checked: true
 ---
 

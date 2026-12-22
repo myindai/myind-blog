@@ -3,7 +3,7 @@ title: "How to Recover Deleted Files on iPhone, and When You Cannot"
 meta_title: "Recover Deleted Files on iPhone, and When You Can't"
 description: "Deleted a file on iPhone? Check Recently Deleted within 30 days, then iCloud.com and backups. Learn when a file is gone and what not to pay for."
 keyword: "recover deleted files iphone"
-date: "2027-01-08"
+date: "2027-01-07"
 checked: true
 ---
 

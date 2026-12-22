@@ -3,7 +3,7 @@ title: "Too Many Screenshots: Why It Happens and How to Fix It"
 meta_title: "Too Many Screenshots? Why It Happens and How to Stop"
 description: "You take screenshots because they are fast. Swap each kind for a better save, delete the rest at once, and stop the pile from growing back."
 keyword: "too many screenshots"
-date: "2027-01-21"
+date: "2027-01-18"
 checked: true
 ---
 
