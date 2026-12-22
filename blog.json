@@ -1,0 +1,77 @@
+{
+  "app": "myind",
+  "repo": "myind-ai/myind-blog",
+  "origin": "https://myind-ai.github.io",
+  "base": "/myind-blog/",
+  "hub": "/myind-blog/",
+  "name": "Myind",
+  "title": "Find and look after the files on your phone",
+  "description": "Practical guides to iPhone files, scans, storage and safe backups.",
+  "job": "Find any file by what is inside it",
+  "text": "A private file manager that searches inside your PDFs, photos and screenshots, and helps you free up space. No account needed.",
+  "site": "https://www.myind.ai/app",
+  "store": "https://apps.apple.com/app/id6829611989",
+  "get": [
+    "Get the app",
+    "https://apps.apple.com/app/id6829611989"
+  ],
+  "getLong": "Get it on the App Store",
+  "nav": [
+    [
+      "Articles",
+      "/myind-blog/"
+    ],
+    [
+      "About the app",
+      "https://www.myind.ai/app"
+    ],
+    [
+      "Source on GitHub",
+      "https://github.com/myind-ai/myind-blog"
+    ]
+  ],
+  "legal": [
+    [
+      "Privacy",
+      "https://www.myind.ai/app-privacy"
+    ],
+    [
+      "Terms",
+      "https://www.myind.ai/terms"
+    ],
+    [
+      "Support",
+      "https://www.myind.ai/app-support"
+    ]
+  ],
+  "bg": "#fff",
+  "hard": false,
+  "empty": "The first ones are being written.",
+  "family": [
+    [
+      "Manga, manhwa and manhua, explained (Drishan)",
+      "https://myind-ai.github.io/drishan-blog/"
+    ],
+    [
+      "Speaking practice you can do alone (Unmute)",
+      "https://myind-ai.github.io/unmute-blog/"
+    ],
+    [
+      "Resumes and interviews, step by step (Kaabil AI)",
+      "https://myind-ai.github.io/kaabil-blog/"
+    ],
+    [
+      "Habits and reminders that hold up (Relog)",
+      "https://myind-ai.github.io/relog-blog/"
+    ],
+    [
+      "Find customers by being useful (OpenReply)",
+      "https://myind-ai.github.io/openreply-blog/"
+    ],
+    [
+      "Alternate history and shared stories (WhatIf)",
+      "https://myind-ai.github.io/whatif-blog/"
+    ]
+  ],
+  "indexnow": "fda9f9fc329a82c98414284f3147a25a"
+}
